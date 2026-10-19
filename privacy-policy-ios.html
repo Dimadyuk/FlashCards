@@ -14,7 +14,7 @@
     <p>The following describes the categories of data processed by the Application:</p>
     <ul>
       <li><strong>Flashcard content (words, translations, categories)</strong> — created by you and stored locally on your device using an on-device database. This data is never transmitted to the Service Provider's servers.</li>
-      <li><strong>On-device translation</strong> — when you use the translation feature, your text is processed entirely on your device using Google ML Kit Translation. Your words and translations are <em>not</em> sent to any remote server. Language model files are downloaded from Google servers once per language pair and then used locally.</li>
+      <li><strong>On-device translation</strong> — when you use the translation feature, your text is processed entirely on your device using Apple's Translation framework, built into iOS. Your words and translations are <em>not</em> sent to the Service Provider or any third-party server. Language files are downloaded and managed by iOS from Apple and then used locally.</li>
       <li><strong>Purchases and subscription status</strong> — processed by RevenueCat on your behalf to manage your subscription.</li>
       <li><strong>Analytics and crash reports</strong> — collected via Google Analytics for Firebase and Firebase Crashlytics to help the Service Provider improve the Application.</li>
       <li><strong>Device and usage data</strong> — including device IP address, pages visited within the Application, time and date of visits, time spent in the Application, and mobile operating system.</li>
@@ -73,7 +73,6 @@
       <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Google Analytics for Firebase</a></li>
       <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Crashlytics</a></li>
       <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Cloud Messaging</a></li>
-      <li><a href="https://developers.google.com/ml-kit" target="_blank" rel="noopener noreferrer">Google ML Kit (on-device translation)</a></li>
       <li><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer">RevenueCat</a></li>
     </ul>
 
